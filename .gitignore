@@ -1,0 +1,13 @@
+# upstream Android source (reference only, not distributed here)
+src-android/
+
+# build artifacts
+switch-port/build/
+*.elf
+*.nacp
+*.nro
+*.map
+*.lst
+*.nso
+*.nsp
+exefs/
